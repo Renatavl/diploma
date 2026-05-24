@@ -1,0 +1,8 @@
+ultralytics>=8.2.0
+gradio>=4.0.0
+torch
+torchvision
+pillow
+pandas
+numpy
+timm
